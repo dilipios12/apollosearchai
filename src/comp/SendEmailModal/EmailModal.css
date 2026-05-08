@@ -1,0 +1,95 @@
+.email-modal-body {
+  padding: 30px;
+}
+
+.title {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 14px;
+}
+
+.section-title {
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+
+.provider-container {
+  display: flex;
+  gap: 15px;
+}
+
+.provider-card {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  width: 100%;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.provider-card img {
+  width: 40px;
+  margin-bottom: 10px;
+}
+
+.provider-card.active {
+  border: 2px solid #007bff;
+}
+
+.provider-card.disabled {
+  opacity: 0.5;
+}
+
+.terms-box {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+  /* font-size: 13px; */
+}
+
+.footer-btn {
+  margin-top: 20px;
+  text-align: right;
+}
+
+button.link-btn.btn.btn-primary {
+    background-color: #1f1b24;
+    border: none;
+}
+
+.link-btn {
+  background: #d4ff00;
+  border: none;
+  color: #000;
+
+  font-weight: 500;
+}
+
+svg.lockicons{
+    margin-left: 190px;
+    font-size: 22px;
+}
+@media (max-width: 480px) {
+    svg.lockicons{
+    margin-left: 54px;
+    font-size: 22px;
+}
+}
+
+@media (max-width:1119px){
+    svg.lockicons{
+    margin-left: 54px;
+    font-size: 22px;
+    }
+}
+
+@media (max-width: 768px) {
+    svg.lockicons{
+    margin-left: 70px;
+    font-size: 22px;
+    }
+}

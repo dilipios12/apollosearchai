@@ -1,0 +1,340 @@
+
+/*  */
+
+span.Close {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 80%;
+}.emailBtn {
+    width: 80%;
+    padding-top: 2rem;
+}
+ .emailBtn button {
+  background: #007bff;
+  border: none;
+  padding: 10px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+} 
+.Close button {
+    background: #d33535;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+}
+.DataShowMainDiv {
+    display: flex;
+    overflow: hidden;
+    flex-direction: column;
+}
+.custom-checkbox {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 8px;
+  cursor: pointer;
+}
+
+/* hide default checkbox */
+.custom-checkbox input {
+  display: none;
+}
+.custom-checkbox input:checked + .checkmark {
+  background: #007bff;   /* blue fill */
+  border-color: white; /* blue border */
+}
+
+/* custom box */
+.checkmark {
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-radius: 5px;
+  background: transparent;
+  transition: all 0.2s ease;
+}
+.Align {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+/* checked state (like your UI - subtle fill) */
+
+.FilterList {
+    display: flex;
+    width: 30%;
+    flex-direction: column;
+    color: white;
+    border: 1px solid #838084;
+    backdrop-filter: blur(113.69999694824219px);
+    border-radius: 0px;
+    margin-right: 12px;
+    background: linear-gradient(173.36deg, rgba(34, 20, 83, 0.23) 1.29%, rgba(32, 8, 66, 0.23) 99.73%);
+}
+span.btnDivFilterList {
+    display: flex;
+    gap: 12px;
+    padding: 18px;
+    justify-content:center;
+}
+span.FilterListCompany ,.FiltterListLocation{
+    padding: 21px 21px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+svg.CompanySvg {
+    font-size: 25px;
+}
+.serachName {
+    padding-left: 8px;
+    display: flex;
+    align-items: center;
+    padding: 7px 11px;
+    gap: 10px;
+    border: 1px solid #838084;
+    backdrop-filter: blur(61.3px);
+    background: linear-gradient(90.22deg, rgb(30 29 29 / 20%) 1.6%, rgb(125 125 125 / 20%) 98.88%);
+    border-radius: 10px;
+    width: 251px;
+    transition: all 0.3s ease;
+}
+
+.serachName input[type="text"] {
+    width: 100%;
+    background: transparent;
+    border: none;
+    font-size: 14px;
+    color: white;
+}
+
+.btnDivFilterList .btnfulter {
+    padding: 8px 17px;
+    }
+/* 🔥 focus effect */
+.serachName:focus-within {
+    border: 1px solid #00bfff;
+    box-shadow: 0 0 6px rgba(0, 191, 255, 0.6);
+}
+.scheduleBox {
+  margin-top: 10px;
+}
+
+.dateInput {
+  width: auto;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+.DatePicler {
+    width: 80%;
+    margin-top:2rem;
+    display: flex;
+    align-items: start;
+}
+.serachName input[type="text"]:focus {
+    outline: none;
+}
+.BtnfilterDiv.fulterDiv > .btnfulter {
+    padding: 13px 27px;
+    display: flex;
+    gap: 6px;
+    font-size: 12px;
+    align-items: center;
+}
+.btnDivFilterList.fulterDiv > .btnfulter svg {
+    font-size: 16px;
+}
+.BtnfilterDiv.fulterDiv {
+    gap: 12px;
+}
+.LeftTableDiv {
+    /* width: 75%; */
+    display: flex;
+} 
+
+
+
+/* eamil Section */
+.emailForm {
+        backdrop-filter: blur(61.29999923706055px);
+    border: 1px solid #838084;
+    display: flex;
+    width: 80%;
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px;
+    border: 1px solid #838084;
+    border-radius: 10px;
+    background: linear-gradient(90.22deg, rgba(217, 217, 217, 0.2035) 1.6%, rgba(141, 141, 141, 0.1998) 98.88%);
+}
+.sendOrSehdual {
+    display: flex;
+    color: white;
+    width: 80%;
+    /* justify-content: space-between; */
+    gap: 4rem;
+    padding-top: 2rem;
+    padding-left: 0px;
+}label.custom-checkbox.EmailCeakbox {
+    gap: 9px;
+}
+.sendOrSehdual label.custom-checkbox {
+    gap: 7px;
+}
+
+.emailForm>input, .emailForm textarea {
+    padding: 10px;
+    border: none;
+    outline: none;
+    border-radius: 6px;
+    background: transparent;
+    color: white;
+    color:#FFFFFF;
+}
+.emailForm>input {
+    border-bottom: 1px solid;
+    border-radius:0px;
+    font-size:14px;
+}
+.emailForm textarea {
+  min-height: 100px;
+  resize: none;
+  font-size:12px;
+}.emailForm textarea::placeholder {
+  color:white;
+}
+
+
+.hero-wrapper {
+    background: #27183a;
+}
+.EmailContiner {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    padding: 26px;
+    background-color: #2b1541;
+    backdrop-filter: blur(113.69999694824219px);
+}
+h1.EmailHeading {
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    width: 80%;
+    padding: 2rem;
+    padding-left: 0px;
+}
+@media (max-width:1199px){
+.DataShowMainDiv {
+   flex-direction:column;
+}
+.LeftTableDiv {
+    width: 100%;
+}.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.serachName {
+    width: auto;
+}
+.BtnfilterDiv.fulterDiv {
+    flex-wrap: wrap;
+}
+}
+@media (max-width:991px){
+    .FilterList {
+    width: 35%;
+}
+}
+@media (max-width: 768px) {
+    .LeftTableDiv {
+    width: 100%;
+    flex-direction: column;
+}
+.btnDivFilterList .btnfulter {
+    padding: 8px 17px;
+    width: stretch;
+}
+.locationInput {
+    width: stretch;
+}
+.FilterList {
+    flex-direction: column;
+    justify-content: space-between;
+    width: auto;
+}
+ .table thead {
+    display: none;
+  }
+
+ .table, .table tbody, .table tr, .table td {
+    display: block;
+    width: 100%;
+    min-width: auto;
+}
+
+.table tr {
+    margin-bottom: 15px;
+    border: 1px solid #555;
+    border-radius: 10px;
+    width: auto;
+    padding: 10px;
+    background: rgba(255,255,255,0.05);
+}
+
+  .table td {
+    text-align: left;
+    padding: 10px;
+    position: relative;
+    padding-left: 40% !important;   
+    width: auto;        
+    overflow: hidden;   
+  }
+.table td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 10px;
+    width: 35%;
+    font-weight: bold;
+    color: #ccc;    
+  }
+
+  .BtnfilterDiv.fulterDiv > .btnfulter {
+    justify-content: center;
+}.tableBtn .btnfulter {
+    justify-content: center;
+}
+.tableBtn {
+    flex-direction: column-reverse;
+}.BtnfilterDiv.fulterDiv {
+    display: flex;
+    flex-direction: column;
+}
+.sort-wrapper button.btnfulter {
+    width: 100%;
+}
+}
+@media(max-width:455px){
+    .table, .table tbody, .table tr, .table td {
+    display: block;
+    overflow: hidden;
+}span.btnDivFilterList {
+    display: flex;
+    gap: 12px;
+    padding: 18px;
+    justify-content: center;
+}
+.sendOrSehdual {
+    gap: 2rem;
+    width: 100%;
+    flex-direction: column;
+}
+}
